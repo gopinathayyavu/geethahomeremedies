@@ -1,0 +1,27 @@
+GEETHA HOME REMEDIES — PREMIUM MULTI-PAGE FRONTEND
+Repair build: 2026-12-02
+
+Includes:
+- 19 storefront/customer HTML pages
+- 8 admin HTML pages
+- Shared responsive styles.css
+- Storefront app.js
+- Admin admin.js
+- Brand logo asset
+- README and this manifest
+
+Repair notes:
+- Resolved dynamically rendered sections remaining hidden because reveal observers were initialized before content injection.
+- Added visible-by-default animation fallback and post-render observation.
+- Added three-slide homepage carousel with manual dots.
+- Redesigned contact page and added validated demo form confirmation.
+- Improved desktop/mobile navigation, icon targets, header sizing, and interaction animations.
+
+Validation:
+- app.js: Node.js syntax check passed
+- admin.js: Node.js syntax check passed
+- Local HTML asset/link references: passed
+
+Scope:
+Static frontend demonstration only. No production backend, secure admin authentication,
+real payment processing, email sending, shipping integration, or shared database.
